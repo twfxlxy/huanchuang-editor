@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+输出/
+windows-host/bin/
+windows-host/obj/
+*.log
+构建*日志.txt
+.DS_Store
+Thumbs.db
