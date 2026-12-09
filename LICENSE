@@ -1,0 +1,22 @@
+环创编辑神器 (huanchuang-editor)
+Copyright (c) 2026 twfxlxy
+
+本项目的源代码、文档、截图以及附带的「非遗在身边」示例素材，
+均采用 知识共享 署名-非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）授权。
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+您可以自由地：
+  共享 — 在任何媒介以任何形式复制、发行本作品；
+  演绎 — 修改、转换或以本作品为基础进行创作。
+惟须遵守下列条件：
+  署名 — 您必须给出适当的署名，提供指向本许可协议的链接，同时标明是否对原始作品作了修改；
+  非商业性使用 — 您不得将本作品用于商业目的。
+
+协议摘要（中文）：https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans
+完整法律文本：    https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans
+Legal code:       https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+第三方组件（Konva、pdf-lib、Three.js、Microsoft Edge WebView2 等）
+仍分别遵循其各自的开源许可协议。

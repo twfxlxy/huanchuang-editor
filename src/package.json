@@ -1,0 +1,36 @@
+{
+  "name": "classroom-decor-simulator",
+  "productName": "环创编辑神器",
+  "version": "1.3.1",
+  "description": "环创素材布置、打印与随包预设编辑器",
+  "author": "twfxlxy",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node scripts/test-variants.cjs",
+    "test:decor": "node scripts/test-variants.cjs decor",
+    "test:handcopy": "node scripts/test-variants.cjs handcopy",
+    "build": "tsc --noEmit && vite build",
+    "build:decor": "tsc --noEmit && vite build --mode decor",
+    "build:handcopy": "tsc --noEmit && vite build --mode handcopy",
+    "package:portable": "npm run build && node scripts/package-portable.cjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.19.0",
+    "konva": "10.9.0",
+    "pdf-lib": "1.17.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/three": "0.180.0",
+    "electron": "43.4.1",
+    "electron-builder": "26.15.3",
+    "playwright-core": "1.60.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.7"
+  },
+  "license": "CC-BY-NC-4.0"
+}
