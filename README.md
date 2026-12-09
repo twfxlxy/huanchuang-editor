@@ -35,7 +35,7 @@
 
 **1. 下载**
 
-打开 [Releases 下载页](../../releases/latest)，下载 `环创编辑神器1.3.1_非遗黑板报示例.zip`。
+打开 [Releases 下载页](../../releases/latest)，下载 `HuanChuang-Editor-1.3.1-Windows.zip`（解压后是「环创编辑神器1.3.1」文件夹，自带「非遗在身边」黑板报示例）。
 
 **2. 解压**
 
