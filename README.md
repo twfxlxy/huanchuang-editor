@@ -5,11 +5,11 @@
 **按真实厘米摆环创，摆好直接打印。**
 
 给老师用的教室环境布置（环创）排版工具：黑板报、后墙、主题墙、各种角落布置都能用。<br>
-免安装、不联网、不注册，Windows 10 / 11 双击就能打开。
+免安装、不联网、不注册。**Windows** 双击就能打开，**苹果电脑（Mac）** 用网页版，在浏览器里打开。
 
 [![下载](https://img.shields.io/badge/下载-环创编辑神器_1.3.1-2e7d5b?style=for-the-badge)](../../releases/latest)
 
-![版本](https://img.shields.io/badge/版本-1.3.1-4a8a6c) ![系统](https://img.shields.io/badge/系统-Windows_10%20%2F%2011-0078d4) ![协议](https://img.shields.io/badge/协议-CC_BY--NC_4.0-lightgrey)
+![版本](https://img.shields.io/badge/版本-1.3.1-4a8a6c) ![系统](https://img.shields.io/badge/系统-Windows_%7C_Mac（网页版）-0078d4) ![协议](https://img.shields.io/badge/协议-CC_BY--NC_4.0-lightgrey)
 
 ![打开就是摆好的样子](docs/images/01-open.jpg)
 
@@ -19,7 +19,7 @@
 
 ## 目录
 
-- [三步用起来（小白看这里）](#三步用起来小白看这里)
+- [先选你的电脑（小白看这里）](#先选你的电脑小白看这里)
 - [让 AI 帮你（Codex、WorkBuddy、豆包都行）](#让-ai-帮你codexworkbuddy豆包都行)
 - [它能做什么](#它能做什么)
 - [特色玩法](#特色玩法)
@@ -31,19 +31,22 @@
 
 ---
 
-## 三步用起来（小白看这里）
+## 先选你的电脑（小白看这里）
 
-**1. 下载**
+打开 [Releases 下载页](../../releases/latest)，在下方 Assets 里按你的电脑选**一个**下载：
 
-打开 [Releases 下载页](../../releases/latest)，下载 `HuanChuang-Editor-1.3.1-Windows.zip`（解压后是「环创编辑神器1.3.1」文件夹，自带「非遗在身边」黑板报示例）。
+| 你的电脑 | 下载这个 | 打开方式 |
+|---|---|---|
+| **Windows 10 / 11** | `HuanChuang-Editor-1.3.1-Windows.zip` | 解压后双击 **`环创编辑神器1.3.1.exe`** |
+| **苹果电脑（Mac）**，或者其他打不开 exe 的电脑 | `HuanChuang-Editor-1.3.1-Web.zip`（网页版） | 解压后双击 **`环创编辑神器.html`**，在浏览器里打开 |
 
-**2. 解压**
+两个版本的界面和功能一样，打开后都是一面已经摆好的 **400 × 130 cm「非遗在身边」后墙黑板报**。可以直接点右上角「打印」，也可以随便改。
 
-在压缩包上点右键，选「全部解压缩」。**一定要先解压**，直接在压缩包里双击会打不开或存不住作品。
+### Windows 版：三步
 
-**3. 双击打开**
-
-进入解压出来的文件夹，双击 **`环创编辑神器1.3.1.exe`**：
+1. 下载 `HuanChuang-Editor-1.3.1-Windows.zip`。
+2. 在压缩包上点右键，选「全部解压缩」。**一定要先解压**，直接在压缩包里双击会打不开或存不住作品。
+3. 进入解压出来的「环创编辑神器1.3.1」文件夹，双击 **`环创编辑神器1.3.1.exe`**。
 
 ```
 环创编辑神器1.3.1\
@@ -53,9 +56,26 @@
 └─ 产品\                    ← 自带的「非遗在身边」后墙黑板报示例
 ```
 
-打开后就是一面已经摆好的 **400 × 130 cm「非遗在身边」后墙黑板报**，可以直接点右上角「打印」，也可以随便改。
-
 > 第一次打开，Windows 如果弹出蓝色的「Windows 已保护你的电脑」，点 **「更多信息」→「仍要运行」**。程序没有数字签名才会这样提示，以后再打开就不会弹了。
+
+### 网页版（Mac 用这个）：三步
+
+1. 下载 `HuanChuang-Editor-1.3.1-Web.zip`。
+2. 双击压缩包解压（Mac 会自动解压出一个文件夹）。
+3. 进入「环创编辑神器_网页版1.3.1」文件夹，双击 **`环创编辑神器.html`**，它会在浏览器里打开。
+
+```
+环创编辑神器_网页版1.3.1/
+├─ 环创编辑神器.html   ← 双击这个
+├─ 先看我.txt          ← 网页版的注意事项
+└─ data/               ← 自带示例的图片，不要删，也不要和 html 分开放
+```
+
+- **推荐用 Chrome 或 Edge**，Safari 也能打开。Mac 上想换浏览器：在 `环创编辑神器.html` 上点右键 →「打开方式」→ 选 Chrome。
+- 网页版不用安装，所以**不会有苹果的安全拦截**，双击就能用。
+- 作品**自动保存在这个浏览器里**。换了浏览器或清理了浏览器数据，作品就看不到了，所以重要的作品请点「文件 → 另存为作品文件」备份。
+- 打印 PDF、导出的文件都会下载到电脑的「下载」文件夹。
+- 收到别人的产品文件夹：左边点「产品」→「打开产品文件夹…」，选中那个文件夹就行。
 
 ---
 
@@ -72,7 +92,7 @@ https://github.com/twfxlxy/huanchuang-editor
   · 打印出来尺寸不对，帮我排查。）
 ```
 
-AI 读完就知道这是什么工具、老师怎么用、产品包怎么做，还能直接跑 `tools/product-pack` 里的脚本帮你生成产品包。你看不懂的步骤，直接让它一步一步教你。
+AI 读完会先问清你用的是 Windows 还是 Mac，告诉你该下载哪个版本；它也知道老师怎么用、产品包怎么做，还能直接跑 `tools/product-pack` 里的脚本帮你生成产品包。你看不懂的步骤，直接让它一步一步教你。
 
 ---
 
@@ -229,8 +249,14 @@ WebView2 是微软的浏览器组件，Windows 10 / 11 一般都自带。少数�
 **Windows 7 能用吗？**<br>
 不能，需要 Windows 10 或 11。
 
-**苹果电脑（Mac）、平板、手机能用吗？**<br>
-现在不能直接用。程序是 Windows 版，在 Mac 上双击打不开。用 Mac 的老师可以：借一台 Windows 电脑来做（学校机房、办公室电脑都行）；或者在 Mac 上用 Parallels 之类的虚拟机装 Windows 试试（我们还没在虚拟机里测过）。做好后生成的打印 PDF 是通用的，用 Mac、手机都能打开，也能发给打印店。
+**苹果电脑（Mac）能用吗？**<br>
+能，用网页版：下载 `HuanChuang-Editor-1.3.1-Web.zip`，解压后双击 `环创编辑神器.html`，推荐用 Chrome 或 Edge 打开。Windows 版的 exe 在 Mac 上打不开。
+
+**网页版打开后，顶部出现红色提示「这个浏览器不允许网页版在本机保存作品」？**<br>
+说明这个浏览器不让本地网页存东西，关掉页面改动就没了。请换 Chrome 或 Edge 打开；或者随时点「文件 → 另存为作品文件」备份。
+
+**平板、手机能用吗？**<br>
+不推荐。界面是给电脑屏幕和鼠标设计的。
 
 **图片里的字能改吗？**<br>
 不能。素材是图片，里面的字是画上去的，没法直接编辑。想改字，请换一张图。
@@ -242,7 +268,7 @@ WebView2 是微软的浏览器组件，Windows 10 / 11 一般都自带。少数�
 整个文件夹一起发（连同「程序文件」和「产品」），不要只拷那一个图标，也不要改「程序文件」里的东西。
 
 **会上传我的数据吗？**<br>
-不会。程序完全离线运行，作品只保存在你自己的电脑上。
+不会。Windows 版和网页版都完全离线运行，作品只保存在你自己的电脑上（网页版存在浏览器里）。
 
 ---
 
@@ -279,6 +305,7 @@ node tools/product-pack/检查产品包.cjs <产品文件夹>   # 必须全部 �
 
 - **界面**：TypeScript + [Vite](https://vitejs.dev/)，画布用 [Konva](https://konvajs.org/)，打印 PDF 用 [pdf-lib](https://pdf-lib.js.org/) 在本地生成。
 - **Windows 外壳（轻量版，发布用的就是它）**：C# / .NET Framework 4.8 + Microsoft Edge WebView2，这两样 Windows 10 / 11 都自带，所以整个程序只有二十多 MB，不用安装。
+- **网页版**：同一份界面，加上 [`web/web-host.js`](web/web-host.js)，在浏览器里实现外壳的接口（作品存 IndexedDB，文件走下载），再用 `tools/build-web.cjs` 打成一个能双击打开的 html，Mac 等系统都能用。
 - **Electron 外壳（完整版）**：`src/electron/`，界面和轻量版是同一份代码，自带浏览器内核，体积大，适合没有 WebView2 的电脑。
 
 ### 目录
@@ -289,8 +316,10 @@ src/                  界面源码（TypeScript）+ Electron 外壳 + 测试
   src/ui/             画布、图层、打印、尺寸、作品页等界面
   src/printing/       PDF 生成
 windows-host/         轻量版 Windows 外壳（C#，WebView2）
+web/                  网页版宿主 web-host.js（在浏览器里提供外壳接口）
 tools/
   assemble-light.cjs  把界面构建结果和外壳组装成「程序文件」文件夹
+  build-web.cjs       把界面构建结果打成离线网页版（单个 html + 内嵌产品）
   launcher/           交付文件夹第一层那个双击用的启动器
   product-pack/       产品包生成 / 检查脚本和格式规范
 docs/images/          README 配图
@@ -318,6 +347,15 @@ node tools\assemble-light.cjs src windows-host\bin\out 输出\环创编辑神器
 ```bat
 %WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /target:winexe /codepage:65001 /optimize+ /win32icon:tools\launcher\app.ico /r:System.Windows.Forms.dll /out:环创编辑神器1.3.1.exe tools\launcher\launcher.cs
 ```
+
+### 构建网页版（任何系统都行）
+
+```bash
+cd src && npm ci && npm run build && cd ..
+node tools/build-web.cjs src/dist 输出/环创编辑神器_网页版 <产品文件夹>
+```
+
+产品文件夹可以不写，也可以写好几个，它们会内嵌进 `data/products.js`，打开网页时自动出现在「产品」页。只有一个产品时会直接打开它。
 
 只想在浏览器里预览界面的话：`cd src && npm install && npx vite`。浏览器里没有 Windows 外壳，所以「产品」页和读写本地文件夹的功能用不了，其他编辑功能都能试。
 
